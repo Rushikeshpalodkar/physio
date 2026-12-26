@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://drmrunalphysio.netlify.app/sitemap.xml

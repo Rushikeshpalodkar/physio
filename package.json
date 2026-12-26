@@ -1,0 +1,11 @@
+{
+  "name": "physiohealth-lite",
+  "version": "3.3.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "node preview.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "description": "Static website. Node is only used for optional local preview and SEO configuration; no dependencies or server hosting required."
+}
